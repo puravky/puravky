@@ -4,11 +4,11 @@
 
 ###
 
-<p data-importer="text" align="left">I enjoy building intelligent applications with NLP, LLMs, and modern web technologies while exploring Agentic AI, automation, and open-source. Currently on a journey to turn ideas into products that solve real problems.</p>
+<p data-importer="text" align="left">I enjoy building intelligent applications with modern web technologies with actual understanding of how systems work while exploring generative & agentic AI. I also love to contribute to open-source projects to grow and help other devs. Currently on a journey to turn ideas into products that solve real problems.</p>
 
 ###
 
-<h4 data-importer="text" align="left">🔭 I'm currently working on generative AI and agentic systems.<br>👯 I'm open to collaborate on open source stuff.<br>☕️ Fun fact: Most of my best code is written after midnight.<br>📫 Reach me at puravkumaryadav@gmail.com<br>👨‍💻 My portfolio is available at https://puravky.me</h4>
+<h4 data-importer="text" align="left">🔭 I'm currently working on generative AI & agentic systems.<br>👯 I'm open to collaborate on open source stuff.<br>☕️ Fun fact: Most of my best code is written after midnight.<br>◡̈ I'm a huge fan of minimalism.<br>📫 Reach me at puravkumar.works@gmail.com<br>👨‍💻 My portfolio is available at https://puravky.me</h4>
 
 ###
 
