@@ -1,36 +1,17 @@
+<img src="./assets/intro.svg" alt="Hey, I'm Purav Kumar. Developer, builder, curious human. I build things for the web, explore intelligent systems and occasionally go down unnecessary technical rabbit holes." width="100%" />
 
-<div align="center">
-  <img src="./assets/midnight.gif" width="100%" />
-
-  <h1>hey, i'm purav.</h1>
-  <p>developer · builder · curious human</p>
-
-  <a href="https://puravky.me">portfolio</a> ·
-  <a href="https://x.com/puravky">twitter</a> ·
-  <a href="https://linkedin.com/in/puravky">linkedin</a> ·
-  <a href="mailto:puravkumar.works@gmail.com">email</a>
-</div>
+[↗ portfolio](https://puravky.me) &nbsp; [↗ twitter](https://x.com/puravky) &nbsp; [↗ linkedin](https://linkedin.com/in/puravky) &nbsp; [↗ email](mailto:puravkumar.works@gmail.com)
 
 ---
 
-I build things for the web, explore intelligent systems,
-and enjoy understanding how things work under the hood.
+### currently exploring /
 
-Currently drawn to agentic AI, full-stack engineering,
-and open-source software.
+<img src="./assets/focus.svg" alt="Agentic AI and tool-using systems; Full-stack engineering; Open-source software" width="100%" />
 
-### currently exploring
+### tools of choice /
 
-- AI agents, automation & tool-using LLMs
-- Full-stack applications & systems engineering
-- Building useful things with simple interfaces
-
-### tools of choice
-
-[![My Skills](https://skillicons.dev/icons?i=ts,py,nextjs,react,nodejs,fastapi,postgres,supabase,docker)](https://skillicons.dev)
+<img src="./assets/stack.svg" alt="TypeScript, Python, Next.js, React, Node.js, PostgreSQL, Docker" width="100%" />
 
 ---
 
-<div align="center">
-  <sub>powered by curiosity, caffeine & questionable sleep schedules.</sub>
-</div>
+<sub>powered by curiosity, caffeine & questionable sleep schedules.</sub>
