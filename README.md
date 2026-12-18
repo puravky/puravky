@@ -1,4 +1,9 @@
-<img src="./intro.svg" alt="Hey, I'm Purav Kumar. Developer, builder, curious human. I build things for the web, explore intelligent systems and occasionally go down unnecessary technical rabbit holes." width="100%" />
+<img
+  align="right"
+  width="140"
+  src="https://raw.githubusercontent.com/Albrut/Albrut/main/sr2712ab0b35ecd.gif"
+/>
+alt="Hey, I'm Purav Kumar. Developer, builder, curious human. I build things for the web, explore intelligent systems and occasionally go down unnecessary technical rabbit holes." width="100%" />
 
 [↗ portfolio](https://puravky.me) &nbsp; [↗ twitter](https://x.com/puravky) &nbsp; [↗ linkedin](https://linkedin.com/in/puravky) &nbsp; [↗ email](mailto:puravkumar.works@gmail.com)
 
