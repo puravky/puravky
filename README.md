@@ -1,59 +1,36 @@
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Hi%20%F0%9F%91%8B,%20I'm%20Purav%20Kumar&fontSize=34&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&strokeWidth=0&descSize=20&descAlign=50&descAlignY=80&textBg=false&theme=cobalt"  />
+
+<div align="center">
+  <img src="./assets/midnight.gif" width="100%" />
+
+  <h1>hey, i'm purav.</h1>
+  <p>developer · builder · curious human</p>
+
+  <a href="https://puravky.me">portfolio</a> ·
+  <a href="https://x.com/puravky">twitter</a> ·
+  <a href="https://linkedin.com/in/puravky">linkedin</a> ·
+  <a href="mailto:puravkumar.works@gmail.com">email</a>
 </div>
 
-###
+---
 
-<p data-importer="text" align="left">I enjoy building intelligent applications with modern web technologies with actual understanding of how systems work while exploring generative & agentic AI. I also love to contribute to open-source projects to grow and help other devs. Currently on a journey to turn ideas into products that solve real problems.</p>
+I build things for the web, explore intelligent systems,
+and enjoy understanding how things work under the hood.
 
-###
+Currently drawn to agentic AI, full-stack engineering,
+and open-source software.
 
-<h4 data-importer="text" align="left">🔭 I'm currently working on generative AI & agentic systems.<br>👯 I'm open to collaborate on open source stuff.<br>☕️ Fun fact: Most of my best code is written after midnight.<br>◡̈ I'm a huge fan of minimalism.<br>📫 Reach me at puravkumar.works@gmail.com<br>👨‍💻 My portfolio is available at https://puravky.me</h4>
+### currently exploring
 
-###
+- AI agents, automation & tool-using LLMs
+- Full-stack applications & systems engineering
+- Building useful things with simple interfaces
 
-<h3 data-importer="text" align="left">Tech Stack:</h3>
+### tools of choice
 
-###
+[![My Skills](https://skillicons.dev/icons?i=ts,py,nextjs,react,nodejs,fastapi,postgres,supabase,docker)](https://skillicons.dev)
 
-<div data-importer="techs" align="left">
-  <img src="https://skillicons.dev/icons?i=ts" height="45" alt="typescript logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="45" alt="nextjs logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="45" alt="nodejs logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=react" height="45" alt="react logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=py" height="45" alt="python logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="45" alt="fastapi logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=pytorch" height="45" alt="pytorch logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="45" alt="supabase logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="postgresql logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="mysql logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="45" alt="tailwindcss logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="45" alt="vercel logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=docker" height="45" alt="docker logo"  />
+---
+
+<div align="center">
+  <sub>powered by curiosity, caffeine & questionable sleep schedules.</sub>
 </div>
-
-###
-
-<div data-importer="image" align="center">
-  <img data-importer="image" height="180" src="https://i.imgflip.com/9aqpd9.jpg"  />
-</div>
-
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&text=Thank%20You!&fontSize=34&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
-
-###
